@@ -25,3 +25,17 @@ This folder contains the detailed design and technical documentation completed b
 **Sprint B Status:** All 5 cards completed, peer-verified, and accepted.
 
 **Implementation Status:** Design and documentation completed. Functional application development and database integration remain future work.
+
+## PDF Viewing Notice
+
+Some Sprint B deliverable PDFs may display an "Invalid PDF" error when viewed through GitHub's built-in PDF preview.
+
+The files have been verified to download and open correctly in external PDF readers, including web browsers and Adobe Acrobat.
+
+**If a PDF does not display on GitHub:**
+
+1. Open the PDF file in this repository.
+2. Click **Download raw file** (download icon).
+3. Open the downloaded file using your preferred PDF reader.
+
+This is a GitHub preview issue and does not affect the contents of the documents.
