@@ -16,8 +16,8 @@ The project is a design and documentation deliverable, not a functioning web app
 
 This folder contains:
 
-- Capstone I Academic Showcase Poster
-- Capstone I Showcase Presentation
+- [Capstone I Academic Showcase Poster](./Capstone%201_%20Academic%20Poster_Ctrl%2BCollaborate_Group51.pdf)
+- [Capstone I Showcase Presentation](./Capstone%201_Slides_Ctrl%2BCollaborate_Group51.pdf)
 - Supporting demonstration materials
 
 ## Interactive Prototype
