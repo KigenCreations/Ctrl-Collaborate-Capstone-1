@@ -1,1 +1,16 @@
 # Sprint A: Planning and Initial Design
+
+This folder contains the planning and design deliverables completed by Team 51, Ctrl + Collaborate, during Sprint A of FIU's CIS 3950 Capstone I course.
+
+## Sprint A Deliverables
+
+- Problem statement and product goals
+- User requirements
+- Ticket workflow and required fields
+- Database technology comparison
+- Ticket storage and retention plan
+- User roles and access requirements
+- System architecture and data-flow design
+- Initial employee and IT staff wireframes
+
+**Sprint A Status:** All 8 cards completed, peer-verified, and accepted.
