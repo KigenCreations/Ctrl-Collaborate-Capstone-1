@@ -14,3 +14,12 @@ This folder contains the planning and design deliverables completed by Team 51, 
 - Initial employee and IT staff wireframes
 
 **Sprint A Status:** All 8 cards completed, peer-verified, and accepted.
+
+## Complete Sprint A Documentation
+
+The consolidated Sprint A document includes the project
+planning, system requirements, all eight card deliverables,
+acceptance criteria, peer reviews, Product Owner approvals,
+meeting records, and sprint evaluation.
+
+- [Complete Sprint A Team Output (PDF - 63 pages)](./Sprint-A-Complete-Team-Output.pdf)
