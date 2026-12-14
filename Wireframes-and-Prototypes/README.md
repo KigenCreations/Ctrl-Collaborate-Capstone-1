@@ -19,4 +19,14 @@ Low- to medium-fidelity wireframes for the employee issue submission form and IT
 - [Employee Walkthrough](https://youtu.be/uzhkWb_rArE)
 - [IT Staff Walkthrough](https://youtu.be/RRZ87tf25mg)
 
+### High-Fidelity Prototype Documentation
+
+The following PDF contains the high-fidelity interface designs
+used during the Capstone I Virtual Showcase, including employee
+and IT staff workflows, ticket submission, activity history,
+messaging, and ticket resolution.
+
+- [View High-Fidelity Prototype (PDF)](./Wireframes-and-Prototypes/Ctrl-Collaborate-High-Fidelity-Prototype.pdf)
+
+
 **Note:** These are proposed interface designs, not a functioning application.
