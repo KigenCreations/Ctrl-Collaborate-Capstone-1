@@ -39,3 +39,13 @@ The files have been verified to download and open correctly in external PDF read
 3. Open the downloaded file using your preferred PDF reader.
 
 This is a GitHub preview issue and does not affect the contents of the documents.
+
+## Complete Sprint B Documentation
+
+The consolidated Sprint B document includes all five card
+deliverables, high-fidelity interface designs, proposed
+Firestore database structure, technical decisions, meeting
+records, peer reviews, design evaluations, Product Owner
+approvals, and Student Outcome 6 supporting evidence.
+
+- [Complete Sprint B Team Output (PDF - 110 pages)](https://github.com/KigenCreations/Ctrl-Collaborate-Capstone-1/blob/main/Sprint-B/Ctrl%20%2B%20Collaborate%20%E2%80%94%20Sprint%20B_Team%20Output.pdf)
