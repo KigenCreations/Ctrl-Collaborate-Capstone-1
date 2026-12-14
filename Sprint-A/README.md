@@ -22,4 +22,4 @@ planning, system requirements, all eight card deliverables,
 acceptance criteria, peer reviews, Product Owner approvals,
 meeting records, and sprint evaluation.
 
-- [Complete Sprint A Team Output (PDF - 63 pages)](./Sprint-A-Complete-Team-Output.pdf)
+- [Complete Sprint A Team Output (PDF - 63 pages)](https://github.com/KigenCreations/Ctrl-Collaborate-Capstone-1/blob/main/Sprint-A/Ctrl%20%2B%20Collaborate%20%E2%80%94%20Sprint%20A_Team%20Output.pdf)
