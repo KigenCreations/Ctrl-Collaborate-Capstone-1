@@ -97,6 +97,7 @@ The Canva prototype uses linked screens to simulate the proposed interface. It i
 - [Employee Perspective](https://youtu.be/uzhkWb_rArE)
 - [IT Staff Perspective](https://youtu.be/RRZ87tf25mg)
 
+  
 ## Sprint A: Planning and Initial Design
 
 Sprint A focused on establishing the foundation of the proposed system.
@@ -140,6 +141,26 @@ Fictional tickets TKT-1040 and TKT-1008 were used to demonstrate ticket submissi
 Design inconsistencies were identified and corrected during the review process.
 
 Formal representative-user testing and functional system testing remain future work.
+
+## Capstone I Virtual Showcase
+
+Our team presented Ctrl + Collaborate at the FIU Fall 2026
+Capstone I Virtual Showcase on December 11, 2026.
+
+The presentation covered our project objectives, proposed
+system architecture, high-fidelity prototypes, technical
+documentation, evaluation results, limitations, and future
+development plans.
+
+### Virtual Showcase Videos
+
+- [Capstone I Showcase Rehearsal](https://www.youtube.com/watch?v=SRPg_UPFpIU)
+- [Final Showcase Demonstration](https://www.youtube.com/watch?v=rSkzJbYeZk8)
+
+### Supporting Materials
+
+- [Academic Poster and Presentation Slides](./Showcase)
+
 
 ## Future Development
 
