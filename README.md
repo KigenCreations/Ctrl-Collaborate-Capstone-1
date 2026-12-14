@@ -161,6 +161,18 @@ development plans.
 
 - [Academic Poster and Presentation Slides](./Showcase)
 
+## Complete Project Documentation
+
+The following consolidated documents provide a detailed
+record of the project's planning, design, technical
+decisions, team collaboration, reviews, and evaluations
+throughout Capstone I.
+
+| Document | Description |
+|---|---|
+| [Sprint A - Complete Team Output](https://github.com/KigenCreations/Ctrl-Collaborate-Capstone-1/blob/main/Sprint-A/Ctrl%20%2B%20Collaborate%20%E2%80%94%20Sprint%20A_Team%20Output.pdf) | Planning, requirements, architecture, technology selection, and initial wireframes (63 pages). |
+| [Sprint B - Complete Team Output](https://github.com/KigenCreations/Ctrl-Collaborate-Capstone-1/blob/main/Sprint-B/Ctrl%20%2B%20Collaborate%20%E2%80%94%20Sprint%20B_Team%20Output.pdf) | High-fidelity designs, technical documentation, SO6 evidence, and design evaluations (110 pages). |
+
 
 ## Future Development
 
